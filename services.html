@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Arcs - Gintama Fan Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --primary: #7C3AED; --secondary: #F472B6; --dark: #18181B; }
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .gradient-text { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .glass { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); background: rgba(255,255,255,0.8); }
+    .nav-link { position: relative; padding-bottom: 4px; }
+    .nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--primary); transition: width 0.3s ease-out; }
+    .nav-link:hover::after, .nav-link-active::after { width: 100%; }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); box-shadow: 0 4px 20px rgba(124, 58, 237, 0.4); }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(124, 58, 237, 0.5); }
+    .card-hover { transition: all 0.3s ease-out; }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.1); }
+    .faq-item summary { cursor: pointer; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item[open] summary ~ * { animation: fadeIn 0.3s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+  <header class="fixed w-full z-50 top-0">
+    <nav class="glass border-b border-gray-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <a href="index.html" class="text-3xl font-bold">
+            <span class="gradient-text">Gintama</span>
+          </a>
+          <div class="hidden md:flex items-center space-x-10">
+            <a href="index.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">Home</a>
+            <a href="about.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">The Story</a>
+            <a href="services.html" class="nav-link nav-link-active text-gray-900 font-semibold">The Arcs</a>
+            <a href="contact.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">Community</a>
+          </div>
+          <div class="hidden md:block">
+             <a href="#watch-guide" class="btn-primary text-white px-6 py-2.5 rounded-full font-semibold transition-all duration-300">Watch Guide</a>
+          </div>
+          <button class="md:hidden text-gray-700"><i class="fas fa-bars text-2xl"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ARCS HERO -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-purple-50 via-white to-pink-50 text-center">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">From Gag-a-Day to Galactic War.</h1>
+        <p class="text-xl text-gray-600 mt-6 leading-relaxed">Gintama's story is told through a series of arcs that range from hilarious single-episode adventures to epic, multi-part sagas that will change the way you see the series. Here are some of the most iconic.</p>
+      </div>
+    </section>
+
+    <!-- ARC CARDS GRID -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="card-hover bg-gray-50 border border-gray-200 rounded-2xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1608229452422-bda515b61548?q=80&w=600&h=400&fit=crop" alt="Benizakura" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <span class="text-sm font-bold text-pink-600">ACTION / DRAMA</span>
+              <h3 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Benizakura Arc</h3>
+              <p class="text-gray-600">The first major serious arc. A cursed sword, a missing friend, and Gintoki's past collide in a battle that sets the stage for everything to come.</p>
+            </div>
+          </div>
+          <div class="card-hover bg-gray-50 border border-gray-200 rounded-2xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1526080676457-4544bf0ebba9?q=80&w=600&h=400&fit=crop" alt="Yoshiwara" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <span class="text-sm font-bold text-purple-600">ACTION / FANTASY</span>
+              <h3 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Yoshiwara in Flames Arc</h3>
+              <p class="text-gray-600">The Yorozuya travel to Yoshiwara, the red-light district in the sky, and find themselves in a war against the King of the Night, Hosen.</p>
+            </div>
+          </div>
+          <div class="card-hover bg-gray-50 border border-gray-200 rounded-2xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1618022732029-84b23835c602?q=80&w=600&h=400&fit=crop" alt="Shogun" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <span class="text-sm font-bold text-pink-600">COMEDY / SLICE OF LIFE</span>
+              <h3 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Shogun Arc (Comedy)</h3>
+              <p class="text-gray-600">Any arc featuring the Shogun is guaranteed chaos. From swimming pools to barbershops, witness the Shogun's tragic-comic adventures.</p>
+            </div>
+          </div>
+          <div class="card-hover bg-gray-50 border border-gray-200 rounded-2xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1596731367035-645c4734e3a8?q=80&w=600&h=400&fit=crop" alt="Shogun Assassination" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <span class="text-sm font-bold text-purple-600">TRAGEDY / ACTION</span>
+              <h3 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Shogun Assassination Arc</h3>
+              <p class="text-gray-600">The turning point. Gintama's comedy fades as a plot to assassinate the Shogun ignites an all-out war, revealing Gintoki's darkest secrets.</p>
+            </div>
+          </div>
+          <div class="card-hover bg-gray-50 border border-gray-200 rounded-2xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1533827432537-70133748f5c8?q=80&w=600&h=400&fit=crop" alt="Shinsengumi" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <span class="text-sm font-bold text-pink-600">DRAMA / ACTION</span>
+              <h3 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Farewell, Shinsengumi Arc</h3>
+              <p class="text-gray-600">Directly following the SA arc, the Shinsengumi face their ultimate crisis. A heartbreaking and epic conclusion for Edo's beloved police force.</p>
+            </div>
+          </div>
+          <div class="card-hover bg-gray-50 border border-gray-200 rounded-2xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436a0976f2?q=80&w=600&h=400&fit=crop" alt="Silver Soul" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <span class="text-sm font-bold text-purple-600">WAR / SCI-FI</span>
+              <h3 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Silver Soul Arc</h3>
+              <p class="text-gray-600">The final, massive arc of the series. All the characters Gintama has built up over hundreds of episodes unite to defend Earth from its ultimate threat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING TABLE (Watch Order Guide) -->
+    <section id="watch-guide" class="py-24 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-900">How to Watch Gintama</h2>
+          <p class="text-xl text-gray-600 mt-4">It's a long journey, but a rewarding one. Choose your path.</p>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+          <div class="bg-white rounded-2xl border border-gray-200 p-8 flex flex-col">
+            <h3 class="text-2xl font-bold text-gray-900">The Casual</h3>
+            <p class="text-purple-600 font-semibold my-4 text-3xl">Just the Hits</p>
+            <p class="text-gray-600 flex-grow">Want the best of both worlds? Watch the first 50 episodes to meet the cast, then jump between top-rated comedy episodes and the major serious arcs.</p>
+            <a href="#" class="mt-8 w-full text-center bg-white text-purple-600 border-2 border-purple-500 px-6 py-3 rounded-full font-bold transition hover:bg-purple-50">View Arc List</a>
+          </div>
+          <div class="bg-gray-900 text-white rounded-2xl border-4 border-purple-500 p-8 flex flex-col shadow-2xl scale-105">
+            <span class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 bg-purple-500 text-white px-4 py-1 rounded-full text-sm font-bold">Recommended</span>
+            <h3 class="text-2xl font-bold">The Purist</h3>
+            <p class="gradient-text font-semibold my-4 text-3xl">The Full Experience</p>
+            <p class="text-gray-300 flex-grow">The definitive way. Watch everything in chronological order (anime seasons + movies). You'll appreciate the serious arcs more after spending hundreds of episodes laughing with the characters.</p>
+            <a href="#" class="mt-8 w-full text-center btn-primary text-white px-6 py-3 rounded-full font-bold transition">Full Watch Order</a>
+          </div>
+          <div class="bg-white rounded-2xl border border-gray-200 p-8 flex flex-col">
+            <h3 class="text-2xl font-bold text-gray-900">The Scholar</h3>
+            <p class="text-pink-600 font-semibold my-4 text-3xl">The Source Material</p>
+            <p class="text-gray-600 flex-grow">Go back to where it all began. Read Hideaki Sorachi's original manga from start to finish to experience the story exactly as the "Gorilla" mangaka intended.</p>
+            <a href="#" class="mt-8 w-full text-center bg-white text-pink-600 border-2 border-pink-500 px-6 py-3 rounded-full font-bold transition hover:bg-pink-50">Read on VIZ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-24 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-gray-900">Frequently Asked Questions</h2>
+        </div>
+        <div class="space-y-4">
+          <details class="faq-item bg-gray-50 p-6 rounded-lg border border-gray-200">
+            <summary class="font-bold text-lg text-gray-900 flex justify-between items-center">Do I have to start from Episode 1? <i class="fas fa-chevron-down transition-transform"></i></summary>
+            <p class="text-gray-600 mt-4">Episodes 1 and 2 are anime-original filler to celebrate the manga getting an anime. It's recommended to start from Episode 3, which is the actual beginning of the story.</p>
+          </details>
+          <details class="faq-item bg-gray-50 p-6 rounded-lg border border-gray-200">
+            <summary class="font-bold text-lg text-gray-900 flex justify-between items-center">Is it really all comedy? <i class="fas fa-chevron-down transition-transform"></i></summary>
+            <p class="text-gray-600 mt-4">No! While Gintama is primarily a comedy, it's famous for its "bait-and-switch." The serious arcs are some of the most intense and emotional in all of shonen anime, dealing with themes of war, loss, and rebellion.</p>
+          </details>
+          <details class="faq-item bg-gray-50 p-6 rounded-lg border border-gray-200">
+            <summary class="font-bold text-lg text-gray-900 flex justify-between items-center">What's with all the 4th wall breaks and parodies? <i class="fas fa-chevron-down transition-transform"></i></summary>
+            <p class="text-gray-600 mt-4">It's the show's signature style! The characters are fully aware they are in an anime, and they constantly make fun of shonen tropes, other anime series, and even their own production staff. It's part of the charm.</p>
+          </details>
+          <details class="faq-item bg-gray-50 p-6 rounded-lg border border-gray-200">
+            <summary class="font-bold text-lg text-gray-900 flex justify-between items-center">When does it "get good"? <i class="fas fa-chevron-down transition-transform"></i></summary>
+            <p class="text-gray-600 mt-4">A common question. While many fans love it from the start, the first major serious arc (Benizakura) starts around episode 58. This is often cited as the point where the series shows its true potential.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-12">
+        <div>
+          <div class="text-3xl font-bold mb-4 gradient-text">Gintama</div>
+          <p class="text-gray-400">An unofficial fan tribute to the greatest story of samurai, aliens, and odd jobs in the universe.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Navigation</h4>
+          <ul class="space-y-3 text-gray-400">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition">The Story</a></li>
+            <li><a href="services.html" class="hover:text-white transition">The Arcs</a></li>
+            <li><a href="contact.html" class="hover:text-white transition">Community</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Official Links</h4>
+          <ul class="space-y-3 text-gray-400">
+            <li><a href="#" class="hover:text-white transition">Official Anime Website</a></li>
+            <li><a href="#" class="hover:text-white transition">Shonen Jump Page</a></li>
+            <li><a href="#" class="hover:text-white transition">VIZ Media</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Join the Fans</h4>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-reddit-alien"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-discord"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+        <p>&copy; 2024 Gintama Fan Project. All rights reserved. Gintama &copy; Hideaki Sorachi/SHUEISHA, TV TOKYO, DENTSU, BNP, ANIPLEX.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
