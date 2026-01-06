@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community - Gintama Fan Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --primary: #7C3AED; --secondary: #F472B6; --dark: #18181B; }
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .gradient-text { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .glass { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); background: rgba(255,255,255,0.8); }
+    .nav-link { position: relative; padding-bottom: 4px; }
+    .nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--primary); transition: width 0.3s ease-out; }
+    .nav-link:hover::after, .nav-link-active::after { width: 100%; }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); box-shadow: 0 4px 20px rgba(124, 58, 237, 0.4); }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(124, 58, 237, 0.5); }
+    .form-input { transition: all 0.3s; }
+    .form-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2); }
+  </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+  <header class="fixed w-full z-50 top-0">
+    <nav class="glass border-b border-gray-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <a href="index.html" class="text-3xl font-bold">
+            <span class="gradient-text">Gintama</span>
+          </a>
+          <div class="hidden md:flex items-center space-x-10">
+            <a href="index.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">Home</a>
+            <a href="about.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">The Story</a>
+            <a href="services.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">The Arcs</a>
+            <a href="contact.html" class="nav-link nav-link-active text-gray-900 font-semibold">Community</a>
+          </div>
+          <div class="hidden md:block">
+             <a href="index.html" class="btn-primary text-white px-6 py-2.5 rounded-full font-semibold transition-all duration-300">Watch Now</a>
+          </div>
+          <button class="md:hidden text-gray-700"><i class="fas fa-bars text-2xl"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- CONTACT HERO -->
+    <section class="pt-32 pb-10 bg-white text-center">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">Join the Global Yorozuya Family.</h1>
+        <p class="text-xl text-gray-600 mt-6 leading-relaxed">Gintama has one of the most passionate and creative fanbases in the world. Connect with fellow fans, share your theories, and keep the spirit of the samurai alive.</p>
+      </div>
+    </section>
+
+    <!-- SPLIT LAYOUT -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-50 rounded-3xl overflow-hidden grid lg:grid-cols-2 border border-gray-200">
+                <!-- Left: Form -->
+                <div class="p-8 md:p-12">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-2">Share Your Favorite Moment</h2>
+                    <p class="text-gray-600 mb-8">What Gintama scene made you laugh the hardest or cry the most? Share it with the community!</p>
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <label for="name" class="font-medium text-gray-700">Name</label>
+                            <input type="text" id="name" name="name" class="form-input w-full mt-2 px-4 py-3 rounded-lg border-gray-300 focus:outline-none" placeholder="Sakata Gintoki">
+                        </div>
+                        <div>
+                            <label for="email" class="font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" name="email" class="form-input w-full mt-2 px-4 py-3 rounded-lg border-gray-300 focus:outline-none" placeholder="strawberry.milk@yorozuya.jp">
+                        </div>
+                        <div>
+                            <label for="moment" class="font-medium text-gray-700">Favorite Arc/Episode</label>
+                            <input type="text" id="moment" name="moment" class="form-input w-full mt-2 px-4 py-3 rounded-lg border-gray-300 focus:outline-none" placeholder="e.g., Shogun Assassination Arc">
+                        </div>
+                        <div>
+                            <label for="message" class="font-medium text-gray-700">Your Message</label>
+                            <textarea id="message" name="message" rows="4" class="form-input w-full mt-2 px-4 py-3 rounded-lg border-gray-300 focus:outline-none" placeholder="The toilet paper episode..."></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full btn-primary text-white px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300">Share with the Community</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Right: Contact Info -->
+                <div class="p-8 md:p-12 bg-gradient-to-br from-purple-600 to-pink-600 text-white">
+                    <h2 class="text-3xl font-bold mb-8">Community Hubs</h2>
+                    <div class="space-y-6">
+                        <a href="#" class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center group-hover:bg-white transition">
+                                <i class="fab fa-reddit-alien text-2xl text-white group-hover:text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">/r/gintama on Reddit</h4>
+                                <p class="text-white/80">The largest Gintama community for discussions, memes, and fan art.</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center group-hover:bg-white transition">
+                                <i class="fab fa-discord text-2xl text-white group-hover:text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Official Discord Server</h4>
+                                <p class="text-white/80">Join live discussions, watch parties, and community events.</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center group-hover:bg-white transition">
+                                <i class="fab fa-twitter text-2xl text-white group-hover:text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">#Gintama on Twitter</h4>
+                                <p class="text-white/80">Follow the hashtag for the latest news, fan reactions, and art.</p>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="mt-12 pt-8 border-t border-white/20">
+                        <h3 class="text-2xl font-bold mb-4">Streaming 24/7</h3>
+                        <p class="text-white/80 mb-4">Relive every moment on your favorite platform.</p>
+                        <div class="flex items-center gap-6">
+                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Crunchyroll_Logo.svg/512px-Crunchyroll_Logo.svg.png" alt="Crunchyroll" class="h-6 brightness-0 invert opacity-80">
+                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Hulu_Logo.svg/512px-Hulu_Logo.svg.png" alt="Hulu" class="h-5 brightness-0 invert opacity-80">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP PLACEHOLDER -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900">Fans Across the Globe</h2>
+                <p class="text-xl text-gray-600 mt-4">From Edo to every corner of the Earth, the Yorozuya's spirit is everywhere.</p>
+            </div>
+            <div class="h-96 rounded-2xl bg-gradient-to-br from-purple-100 to-pink-100 flex items-center justify-center border border-gray-200">
+                <i class="fas fa-globe-asia text-6xl text-purple-400"></i>
+            </div>
+        </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-12">
+        <div>
+          <div class="text-3xl font-bold mb-4 gradient-text">Gintama</div>
+          <p class="text-gray-400">An unofficial fan tribute to the greatest story of samurai, aliens, and odd jobs in the universe.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Navigation</h4>
+          <ul class="space-y-3 text-gray-400">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition">The Story</a></li>
+            <li><a href="services.html" class="hover:text-white transition">The Arcs</a></li>
+            <li><a href="contact.html" class="hover:text-white transition">Community</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Official Links</h4>
+          <ul class="space-y-3 text-gray-400">
+            <li><a href="#" class="hover:text-white transition">Official Anime Website</a></li>
+            <li><a href="#" class="hover:text-white transition">Shonen Jump Page</a></li>
+            <li><a href="#" class="hover:text-white transition">VIZ Media</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Join the Fans</h4>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-reddit-alien"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-discord"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+        <p>&copy; 2024 Gintama Fan Project. All rights reserved. Gintama &copy; Hideaki Sorachi/SHUEISHA, TV TOKYO, DENTSU, BNP, ANIPLEX.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
