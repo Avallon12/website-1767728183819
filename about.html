@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Story - Gintama Fan Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --primary: #7C3AED; --secondary: #F472B6; --dark: #18181B; }
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .gradient-text { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .glass { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); background: rgba(255,255,255,0.8); }
+    .nav-link { position: relative; padding-bottom: 4px; }
+    .nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--primary); transition: width 0.3s ease-out; }
+    .nav-link:hover::after, .nav-link-active::after { width: 100%; }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); box-shadow: 0 4px 20px rgba(124, 58, 237, 0.4); }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(124, 58, 237, 0.5); }
+    .card-hover { transition: all 0.3s ease-out; }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.1); }
+  </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+  <header class="fixed w-full z-50 top-0">
+    <nav class="glass border-b border-gray-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <a href="index.html" class="text-3xl font-bold">
+            <span class="gradient-text">Gintama</span>
+          </a>
+          <div class="hidden md:flex items-center space-x-10">
+            <a href="index.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">Home</a>
+            <a href="about.html" class="nav-link nav-link-active text-gray-900 font-semibold">The Story</a>
+            <a href="services.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">The Arcs</a>
+            <a href="contact.html" class="nav-link text-gray-600 hover:text-gray-900 font-medium">Community</a>
+          </div>
+          <div class="hidden md:block">
+             <a href="services.html" class="btn-primary text-white px-6 py-2.5 rounded-full font-semibold transition-all duration-300">Explore Arcs</a>
+          </div>
+          <button class="md:hidden text-gray-700"><i class="fas fa-bars text-2xl"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ABOUT HERO -->
+    <section class="pt-32 pb-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <span class="text-purple-600 font-semibold text-sm uppercase tracking-wider">The Setting</span>
+            <h1 class="text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mt-4 mb-6">Welcome to Kabuki District, Edo.</h1>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">In an alternate-history late-Edo period, humanity is attacked by aliens called "Amanto." The samurai of Japan fought to defend Earth, but the shōgun cowardly surrendered. Now, swords are banned and the samurai are treated with disregard. The story follows an eccentric samurai, Gintoki Sakata, who works as a freelancer alongside his friends Shinpachi Shimura and Kagura in order to pay the monthly rent.</p>
+          </div>
+          <div>
+            <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=1200&h=800&fit=crop" alt="Edo Street" class="rounded-2xl shadow-xl w-full h-auto object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE THEMES (Mission/Vision) -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900">The Soul of the Samurai</h2>
+                <p class="text-xl text-gray-600 mt-4">Beyond the gags and parodies lies a story with profound themes.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="bg-white p-8 rounded-2xl border border-gray-200">
+                    <i class="fas fa-users text-4xl gradient-text mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Found Family</h3>
+                    <p class="text-gray-600">The core of Gintama is the unbreakable bonds between misfits who find a home in each other, proving family isn't just about blood.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-200">
+                    <i class="fas fa-torii-gate text-4xl gradient-text mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Living Your Own Bushido</h3>
+                    <p class="text-gray-600">In an era where the samurai code is dead, Gintoki and his friends forge their own path, protecting what's truly important to them.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-200">
+                    <i class="fas fa-moon text-4xl gradient-text mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Laughing Through Hardship</h3>
+                    <p class="text-gray-600">Gintama teaches that even in the darkest times, humor and absurdity can be a source of strength and resilience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION (Characters) -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-900">The Main Cast</h2>
+          <p class="text-xl text-gray-600 mt-4">The heart and soul of the Yorozuya.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="text-center group">
+            <img src="https://images.unsplash.com/photo-1615789591457-74a63395c990?w=300&h=300&fit=crop&q=80" alt="Gintoki Sakata" class="w-48 h-48 mx-auto rounded-full object-cover shadow-lg border-4 border-white group-hover:border-purple-400 transition-all duration-300">
+            <h3 class="text-xl font-bold mt-6 mb-1 text-gray-900">Gintoki Sakata</h3>
+            <p class="text-gray-500">The Shiroyasha / Sugar Fiend</p>
+          </div>
+          <div class="text-center group">
+            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?w=300&h=300&fit=crop&q=80" alt="Shinpachi Shimura" class="w-48 h-48 mx-auto rounded-full object-cover shadow-lg border-4 border-white group-hover:border-purple-400 transition-all duration-300">
+            <h3 class="text-xl font-bold mt-6 mb-1 text-gray-900">Shinpachi Shimura</h3>
+            <p class="text-gray-500">The Straight Man / Otaku</p>
+          </div>
+          <div class="text-center group">
+            <img src="https://images.unsplash.com/photo-1614283233556-f35b0c801efd?w=300&h=300&fit=crop&q=80" alt="Kagura" class="w-48 h-48 mx-auto rounded-full object-cover shadow-lg border-4 border-white group-hover:border-purple-400 transition-all duration-300">
+            <h3 class="text-xl font-bold mt-6 mb-1 text-gray-900">Kagura</h3>
+            <p class="text-gray-500">Yato Clan Alien /酢昆布Lover</p>
+          </div>
+          <div class="text-center group">
+            <img src="https://images.unsplash.com/photo-1583511655826-0ab469152a07?w=300&h=300&fit=crop&q=80" alt="Sadaharu" class="w-48 h-48 mx-auto rounded-full object-cover shadow-lg border-4 border-white group-hover:border-purple-400 transition-all duration-300">
+            <h3 class="text-xl font-bold mt-6 mb-1 text-gray-900">Sadaharu</h3>
+            <p class="text-gray-500">Inugami / Mascot</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE SECTION -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900">A Legendary Journey</h2>
+                <p class="text-xl text-gray-600 mt-4">The history of a modern classic.</p>
+            </div>
+            <div class="relative">
+                <div class="absolute left-1/2 w-1 h-full bg-gray-300 -translate-x-1/2"></div>
+                <div class="space-y-16">
+                    <div class="flex items-center relative">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                                <p class="text-purple-600 font-bold">December 8, 2003</p>
+                                <h3 class="text-xl font-bold mt-1">Manga Serialization Begins</h3>
+                                <p class="text-gray-600 mt-2">Hideaki Sorachi's Gintama debuts in Weekly Shōnen Jump, changing the landscape of comedy manga forever.</p>
+                            </div>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-purple-500 border-4 border-white absolute left-1/2 -translate-x-1/2 z-10 flex items-center justify-center"><i class="fas fa-book text-white"></i></div>
+                    </div>
+                     <div class="flex items-center relative">
+                        <div class="w-1/2"></div>
+                        <div class="w-1/2 pl-8">
+                           <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                                <p class="text-pink-600 font-bold">April 4, 2006</p>
+                                <h3 class="text-xl font-bold mt-1">Anime Premieres</h3>
+                                <p class="text-gray-600 mt-2">The first episode airs on TV Tokyo, bringing the chaotic world of Gintama to life with its iconic voice cast.</p>
+                            </div>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-pink-500 border-4 border-white absolute left-1/2 -translate-x-1/2 z-10 flex items-center justify-center"><i class="fas fa-tv text-white"></i></div>
+                    </div>
+                    <div class="flex items-center relative">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                                <p class="text-purple-600 font-bold">January 8, 2021</p>
+                                <h3 class="text-xl font-bold mt-1">Gintama: The Final</h3>
+                                <p class="text-gray-600 mt-2">The "final" movie is released, adapting the last chapters of the manga and providing a spectacular (but maybe not final?) conclusion.</p>
+                            </div>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-purple-500 border-4 border-white absolute left-1/2 -translate-x-1/2 z-10 flex items-center justify-center"><i class="fas fa-film text-white"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-24 bg-white">
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Ready for the Next Chapter?</h2>
+        <p class="text-xl text-gray-600 mb-10">The story is vast and full of unforgettable moments. Discover the legendary arcs that define the Gintama experience.</p>
+        <a href="services.html" class="btn-primary inline-block text-white px-10 py-4 rounded-full font-bold text-lg transition-all duration-300">Explore the Major Arcs <i class="fas fa-arrow-right ml-2"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-12">
+        <div>
+          <div class="text-3xl font-bold mb-4 gradient-text">Gintama</div>
+          <p class="text-gray-400">An unofficial fan tribute to the greatest story of samurai, aliens, and odd jobs in the universe.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Navigation</h4>
+          <ul class="space-y-3 text-gray-400">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition">The Story</a></li>
+            <li><a href="services.html" class="hover:text-white transition">The Arcs</a></li>
+            <li><a href="contact.html" class="hover:text-white transition">Community</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Official Links</h4>
+          <ul class="space-y-3 text-gray-400">
+            <li><a href="#" class="hover:text-white transition">Official Anime Website</a></li>
+            <li><a href="#" class="hover:text-white transition">Shonen Jump Page</a></li>
+            <li><a href="#" class="hover:text-white transition">VIZ Media</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 uppercase tracking-wider text-gray-300">Join the Fans</h4>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-reddit-alien"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition"><i class="fab fa-discord"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+        <p>&copy; 2024 Gintama Fan Project. All rights reserved. Gintama &copy; Hideaki Sorachi/SHUEISHA, TV TOKYO, DENTSU, BNP, ANIPLEX.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
